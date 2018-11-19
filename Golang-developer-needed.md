@@ -35,7 +35,7 @@ We have made bad experiences with so-called digital nomads, spending only a few 
 
 You must be allowed to send regular invoices fulfilling all legal requirements of the European Union. In brief, this means, we need your first name, last name, full address. EU-VAT-ID is needed if your country of residence is inside the EU. 
 
-You are responsible for issuing a valid invoice. Without a valid invoice, we can not issue a payment. Please review your settings in upwork. An invoice issued using upwork's templates is not necessarily valid. All invoices must exclude VAT except if your country of residence is Germany. Before starting we will ask you for a test invoice. 
+You are responsible for issuing a valid invoice. Without a valid invoice, we can not issue a payment. All invoices must exclude VAT except if your country of residence is Germany. Before starting we will ask you for a test invoice. 
 
 Up for the challenge? We are looking forward to hearing from you! Needless to say that this is a long journey for us - and if you excel there might be options for longer engagements.
 
