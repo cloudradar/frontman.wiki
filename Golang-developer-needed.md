@@ -1,7 +1,3 @@
-## Intro
-**The most important things first**
-> Respect the rules of upwork. All communication attempts via personal email, LinkedIn, Skype, Whatsapp etc. will be ignored silently. Save your time!
-
 ## Searching for help in  golang development
 We are searching for a talented and experienced go-developer for a long-term project who contributes to our monitoring software Frontman and Cagent. https://github.com/cloudradar-monitoring/.
 
